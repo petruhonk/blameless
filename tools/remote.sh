@@ -10,7 +10,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 R=/root/blameless
-SRC="src test e2e tools server deploy index.html style.css serve.mjs package.json package-lock.json tsconfig.json build.mjs"
+SRC="src test e2e tools server deploy index.html style.css serve.mjs package.json package-lock.json tsconfig.json build.mjs LICENSE README.md"
 ssh_() { sshub exec build-server --timeout "${T:-900}" -- "$@"; }
 
 pull() {
