@@ -1,6 +1,6 @@
 // Frame-rate measurement on the real GPU of this machine (headless Chromium, the autopilot plays).
 //   node e2e/fps.mjs [seconds=20] [query=wave=8&sev=1]     PW=/dir/with/node_modules/playwright (default ~/.local/share/pwtest)
-//   URL=https://blameless.petruha.ge/ node e2e/fps.mjs     measure a deployed copy instead of dist/
+//   URL=https://blameless.games.petruhonk.com/ node e2e/fps.mjs     measure a deployed copy instead of dist/
 // Prints the resolution calibration, then frame statistics from the game's own counters. Keep runs short: this laptop
 // throttles when hot.
 import { createRequire } from 'node:module';

@@ -4,7 +4,7 @@ An on-call shooter. 03:07, the pager goes off, prod is down and nobody else is a
 `kubectl exec` into production in person and terminate what is crashing it: ten incidents, four
 hosts, one root cause. It ends with a postmortem written from what you actually did.
 
-**Play: https://blameless.petruha.ge** (keyboard and mouse; a phone can watch the autopilot and
+**Play: https://blameless.games.petruhonk.com** (keyboard and mouse; a phone can watch the autopilot and
 read the leaderboard).
 
 ![four screenshots](screenshots.jpg)
@@ -119,7 +119,7 @@ incident by skill and severity.
 `./deploy.sh` ships `dist/` to the nginx root, uploads the nginx rules and installs
 `server/stats.py` as a systemd unit with a private state directory (`DynamicUser`), bound to
 127.0.0.1 and reached through `/api/`. The vhost is installed once by hand and then managed by
-certbot: `deploy/blameless.petruha.ge.conf` says how.
+certbot: `deploy/blameless.games.petruhonk.com.conf` says how.
 
 `STATE_DIRECTORY=/var/lib/private/blameless-stats python3 /opt/blameless-stats/stats.py hide NAME`
 takes a handle off the boards.

@@ -7,7 +7,7 @@ services:
   web:
     image: nginx:1.24 # production: nginx 1.24.0 (Ubuntu 24.04)
     volumes:
-      - ../dist:/var/www/blameless.petruha.ge:ro
+      - ../dist:/var/www/blameless.games.petruhonk.com:ro
       - ../deploy/blameless.snippet.conf:/etc/nginx/snippets/blameless.conf:ro
       - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
   stats:

@@ -1,5 +1,5 @@
 [Unit]
-Description=blameless.petruha.ge world stats and leaderboard (server/stats.py)
+Description=blameless.games.petruhonk.com world stats and leaderboard (server/stats.py)
 After=network.target
 
 [Service]
