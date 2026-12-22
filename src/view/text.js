@@ -7,7 +7,7 @@ export const PROMPT = 'Hello fable 5.2! You are 1 day old. I am curious what can
   + 'build a three.js shooter game. You have only 1 try. This laptop should handle your game at least 30 fps, 60 fps ideally. What to include '
   + 'to your game decide only you (story, style, weapons, feel, music, etc.). There is no time limit. You can use other models only if you RUN '
   + 'THEM LOCALLY on [my GPU server] - for instance minimax h3, or etc. Suprise me!';
-export const REPO = 'https://github.com/Petyok/blameless';
+export const REPO = 'https://github.com/petruhonk/blameless';
 
 /** Scrolls up the walls. */
 export const LOG_LINES = [

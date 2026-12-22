@@ -9,9 +9,11 @@
 #   remote.sh assets             fetch assets/ after regenerating audio there
 set -eu
 cd "$(dirname "$0")/.."
+HOST=${BUILD_HOST:-$(cat ops/build-host 2>/dev/null || true)} # ssh alias of the build server; ops/ is not in the repository
+: "${HOST:?set BUILD_HOST, or write the ssh alias of the build server to ops/build-host}"
 R=/root/blameless
 SRC="src test e2e tools server deploy index.html style.css serve.mjs package.json package-lock.json tsconfig.json build.mjs LICENSE README.md"
-ssh_() { sshub exec build-server --timeout "${T:-900}" -- "$@"; }
+ssh_() { sshub exec "$HOST" --timeout "${T:-900}" -- "$@"; }
 
 pull() {
   meta=$(ssh_ "stat -c %s $R/$1 && sha256sum $R/$1 | cut -d' ' -f1")
